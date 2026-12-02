@@ -10,6 +10,7 @@
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+  <script src="https://cdn.jsdelivr.net/npm/dayjs@1.11.23/dayjs.min.js"></script>
 
   <style>
     .newspaper-columns {
@@ -152,50 +153,58 @@
         const logoList = document.getElementById("logoList");
         logoList.innerHTML = "";
 
+        const syncStatus = `<abbr title="This logo retrieved from ICPC Global database">synced</abbr>`;
+
         Object.entries(orgsByCountry)
           .sort(([lhsKey], [rhsKey]) => countryName[lhsKey].localeCompare(countryName[rhsKey]))
           .forEach(([code, row]) => {
-          const groupName = document.createElement("h3");
-          groupName.textContent = countryName[code];
-          logoList.appendChild(groupName);
+            const groupName = document.createElement("h3");
+            groupName.textContent = countryName[code];
+            logoList.appendChild(groupName);
 
-          const groupEntries = document.createElement("ul");
-          groupEntries.className = "newspaper-columns";
+            const groupEntries = document.createElement("ul");
+            groupEntries.className = "newspaper-columns";
 
-          row
-            .sort((lhs, rhs) => lhs.formal_name.localeCompare(rhs.formal_name))
-            .forEach(org => {
-              org.img = (org.imgext ?? "") === "" ? "" : `./university/${org.id}.${org.imgext}`;
-              org.imgtype = org.imgext;
-              delete org.imgext;
+            row
+              .sort((lhs, rhs) => lhs.formal_name.localeCompare(rhs.formal_name))
+              .forEach(org => {
+                org.img = (org.imgext ?? "") === "" ? "" : `./university/${org.id}.${org.imgext}`;
+                org.imgtype = org.imgext;
+                delete org.imgext;
 
-              if (org.synced) {
-                org.img = `https://icpc.global/api/contest/public/institutionLogo/${org.id}/download`;
-                org.imgsource = "ICPC Global";
-              }
+                if (org.verified_at) {
+                  org.verified_at = dayjs(org.verified_at).format("MMM D, YYYY");
+                } else {
+                  org.verified_at = "-"
+                }
 
-              const orgEntry = document.createElement("li");
-              orgEntry.textContent = `${org.formal_name} (no data)`;
+                if (org.synced) {
+                  org.imgsource = "ICPC Global";
+                }
 
-              if (org.img !== "") {
-                const orgA = document.createElement("a");
-                orgA.textContent = org.formal_name;
-                orgA.setAttribute("href", "#");
-                orgA.setAttribute("data-bs-toggle", "modal");
-                orgA.setAttribute("data-bs-target", "#logoModal");
+                const orgEntry = document.createElement("li");
+                orgEntry.textContent = `${org.formal_name} (no data)`;
 
-                Object.entries(org).forEach(([key, value]) => {
-                  orgA.setAttribute(`data-custom-${key}`, value);
-                });
+                if (org.img !== "") {
+                  const orgA = document.createElement("a");
+                  orgA.textContent = org.formal_name;
+                  orgA.setAttribute("href", "#");
+                  orgA.setAttribute("data-bs-toggle", "modal");
+                  orgA.setAttribute("data-bs-target", "#logoModal");
 
-                orgEntry.innerHTML = orgA.outerHTML + (org.synced ? " (synced)" : "");
-              }
+                  Object.entries(org).forEach(([key, value]) => {
+                    orgA.setAttribute(`data-custom-${key}`, value);
+                  });
 
-              groupEntries.appendChild(orgEntry);
-            });
+                  orgEntry.innerHTML = orgA.outerHTML + (org.synced ? ` (${syncStatus})` : "");
+                }
 
-          logoList.appendChild(groupEntries);
-        });
+                groupEntries.appendChild(orgEntry);
+              });
+
+            logoList.appendChild(groupEntries);
+          }
+        );
       });
   });
 
@@ -214,6 +223,7 @@
       {"key": "Short name", "value": `<code>${org.name}</code>` || "-"},
       {"key": "MIME Type", "value": org.imgtype || "Unknown"},
       {"key": "Image Source", "value": org.imgsource},
+      {"key": "Last Verification", "value": org.verified_at},
       {"key": "Synced to ICPC Global", "value": org.synced},
       {"key": "Original image", "value": `<a href="${org.img}" target="blank">click here</a>` || "-"},
     ]);

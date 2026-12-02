@@ -27,8 +27,8 @@
       "formal_name": "BINUS University",
       "imgext": "svg",
       "imgsource": "ICPC Global",
-      "verified": false,
-      "synced": false
+      "verified_at": null,
+      "synced": true
     },
     {
       "id": "626",
@@ -37,8 +37,8 @@
       "formal_name": "Gunadarma University",
       "imgext": "png",
       "imgsource": "ICPC Global",
-      "verified": false,
-      "synced": false
+      "verified_at": null,
+      "synced": true
     },
     {
       "id": "1426",
@@ -47,7 +47,7 @@
       "formal_name": "Parahyangan University",
       "imgext": "png",
       "imgsource": "Previous ICPC Asia Jakarta",
-      "verified": true,
+      "verified_at": "2026-11-26T00:00:00Z",
       "synced": false
     },
     {
@@ -57,8 +57,8 @@
       "formal_name": "Universitas Indonesia",
       "imgext": "svg",
       "imgsource": "ICPC Global",
-      "verified": true,
-      "synced": false
+      "verified_at": "2026-11-26T00:00:00Z",
+      "synced": true
     },
     {
       "id": "2972",
@@ -67,7 +67,7 @@
       "formal_name": "Universitas Pelita Harapan",
       "imgext": "png",
       "imgsource": "Previous ICPC Asia Jakarta",
-      "verified": true,
+      "verified_at": "2026-11-26T00:00:00Z",
       "synced": false
     },
     {
@@ -77,7 +77,7 @@
       "formal_name": "Institut Pertanian Bogor",
       "imgext": "png",
       "imgsource": "Previous ICPC Asia Jakarta",
-      "verified": false,
+      "verified_at": null,
       "synced": false
     },
     {
@@ -87,7 +87,7 @@
       "formal_name": "Politeknik Negeri Bandung",
       "imgext": "png",
       "imgsource": "ICPC Asia Jakarta 2026 Committee (resized)",
-      "verified": false,
+      "verified_at": null,
       "synced": false
     },
     {
@@ -97,7 +97,7 @@
       "formal_name": "University of Padjadjaran",
       "imgext": "png",
       "imgsource": "Previous ICPC Asia Jakarta",
-      "verified": true,
+      "verified_at": "2026-11-26T00:00:00Z",
       "synced": false
     },
     {
@@ -107,8 +107,8 @@
       "formal_name": "President University",
       "imgext": "jpg",
       "imgsource": "ICPC Global",
-      "verified": false,
-      "synced": false
+      "verified_at": null,
+      "synced": true
     },
     {
       "id": "3010",
@@ -117,7 +117,7 @@
       "formal_name": "Institut Teknologi Sepuluh Nopember",
       "imgext": "png",
       "imgsource": "Previous ICPC Asia Jakarta",
-      "verified": false,
+      "verified_at": null,
       "synced": false
     },
     {
@@ -127,7 +127,7 @@
       "formal_name": "Universitas Gadjah Mada",
       "imgext": "png",
       "imgsource": "ICPC Asia Jakarta 2026 Committee (resized)",
-      "verified": false,
+      "verified_at": null,
       "synced": false
     },
     {
@@ -136,8 +136,8 @@
       "name": "STMIK",
       "formal_name": "Universitas Mikroskil",
       "imgext": "png",
-      "imgsource": "ICPC Asia Jakarta 2026",
-      "verified": false,
+      "imgsource": "ICPC Asia Jakarta 2026 Submission",
+      "verified_at": "2026-11-26T00:00:00Z",
       "synced": false
     },
     {
@@ -147,7 +147,7 @@
       "formal_name": "Budi Luhur University",
       "imgext": "",
       "imgsource": "",
-      "verified": false,
+      "verified_at": null,
       "synced": false
     },
     {
@@ -157,8 +157,8 @@
       "formal_name": "Institut Teknologi Bandung",
       "imgext": "svg",
       "imgsource": "ICPC Global",
-      "verified": false,
-      "synced": false
+      "verified_at": null,
+      "synced": true
     },
     {
       "id": "3870",
@@ -167,7 +167,7 @@
       "formal_name": "Universitas Multimedia Nusantara",
       "imgext": "",
       "imgsource": "",
-      "verified": false,
+      "verified_at": null,
       "synced": false
     },
     {
@@ -176,8 +176,8 @@
       "name": "",
       "formal_name": "Brawijaya University",
       "imgext": "png",
-      "imgsource": "ICPC Asia Jakarta 2026 (resized)",
-      "verified": false,
+      "imgsource": "ICPC Asia Jakarta 2026 Submission (resized)",
+      "verified_at": "2026-11-26T00:00:00Z",
       "synced": false
     },
     {
@@ -187,7 +187,7 @@
       "formal_name": "Telkom University",
       "imgext": "png",
       "imgsource": "Previous ICPC Asia Jakarta",
-      "verified": false,
+      "verified_at": null,
       "synced": false
     },
     {
@@ -196,8 +196,8 @@
       "name": "UNDIP",
       "formal_name": "Universitas Diponegoro",
       "imgext": "png",
-      "imgsource": "ICPC Asia Jakarta 2026 (resized)",
-      "verified": false,
+      "imgsource": "ICPC Asia Jakarta 2026 Submission (resized)",
+      "verified_at": "2026-11-26T00:00:00Z",
       "synced": false
     },
     {
@@ -207,7 +207,7 @@
       "formal_name": "Sebelas Maret University",
       "imgext": "png",
       "imgsource": "Previous ICPC Asia Jakarta",
-      "verified": false,
+      "verified_at": null,
       "synced": false
     },
     {
@@ -217,8 +217,8 @@
       "formal_name": "Institut Teknologi Del",
       "imgext": "jpg",
       "imgsource": "ICPC Global",
-      "verified": false,
-      "synced": false
+      "verified_at": null,
+      "synced": true
     },
     {
       "id": "7653",
@@ -227,7 +227,7 @@
       "formal_name": "Universitas Airlangga",
       "imgext": "",
       "imgsource": "",
-      "verified": false,
+      "verified_at": null,
       "synced": false
     },
     {
@@ -237,7 +237,7 @@
       "formal_name": "Universitas Tanjungpura",
       "imgext": "png",
       "imgsource": "Previous ICPC Asia Jakarta",
-      "verified": true,
+      "verified_at": "2026-11-26T00:00:00Z",
       "synced": false
     },
     {
@@ -247,7 +247,7 @@
       "formal_name": "Universitas Pembangunan Nasional \"Veteran\" Yogyakarta",
       "imgext": "",
       "imgsource": "",
-      "verified": false,
+      "verified_at": null,
       "synced": false
     },
     {
@@ -257,7 +257,7 @@
       "formal_name": "Universitas Pendidikan Indonesia",
       "imgext": "png",
       "imgsource": "ICPC Asia Jakarta 2026 Committee (resized)",
-      "verified": false,
+      "verified_at": null,
       "synced": false
     },
     {
@@ -266,8 +266,8 @@
       "name": "UNHAS",
       "formal_name": "Universitas Hasanuddin",
       "imgext": "png",
-      "imgsource": "ICPC Asia Jakarta 2026 (resized)",
-      "verified": false,
+      "imgsource": "ICPC Asia Jakarta 2026 Submission (resized)",
+      "verified_at": "2026-11-26T00:00:00Z",
       "synced": false
     },
     {
@@ -277,7 +277,7 @@
       "formal_name": "Universitas Udayana",
       "imgext": "png",
       "imgsource": "Previous ICPC Asia Jakarta",
-      "verified": false,
+      "verified_at": null,
       "synced": false
     },
     {
@@ -287,7 +287,7 @@
       "formal_name": "Indonesia Defense University",
       "imgext": "",
       "imgsource": "",
-      "verified": false,
+      "verified_at": null,
       "synced": false
     },
     {
@@ -297,7 +297,7 @@
       "formal_name": "Universitas Jenderal Soedirman",
       "imgext": "png",
       "imgsource": "Previous ICPC Asia Jakarta",
-      "verified": false,
+      "verified_at": null,
       "synced": false
     },
     {
@@ -307,7 +307,7 @@
       "formal_name": "Calvin Institute of Technology",
       "imgext": "png",
       "imgsource": "Previous ICPC Asia Jakarta",
-      "verified": false,
+      "verified_at": null,
       "synced": false
     },
     {
@@ -317,7 +317,7 @@
       "formal_name": "Sam Ratulangi University",
       "imgext": "png",
       "imgsource": "Previous ICPC Asia Jakarta",
-      "verified": true,
+      "verified_at": "2026-11-26T00:00:00Z",
       "synced": false
     },
     {
@@ -327,8 +327,8 @@
       "formal_name": "National Yang Ming Chiao Tung University",
       "imgext": "svg",
       "imgsource": "ICPC Global",
-      "verified": false,
-      "synced": false
+      "verified_at": null,
+      "synced": true
     },
     {
       "id": "637",
@@ -337,8 +337,8 @@
       "formal_name": "Hanyang University",
       "imgext": "svg",
       "imgsource": "ICPC Global",
-      "verified": true,
-      "synced": false
+      "verified_at": "2026-11-26T00:00:00Z",
+      "synced": true
     },
     {
       "id": "1025",
@@ -347,8 +347,8 @@
       "formal_name": "KAIST",
       "imgext": "svg",
       "imgsource": "ICPC Global",
-      "verified": false,
-      "synced": false
+      "verified_at": null,
+      "synced": true
     },
     {
       "id": "1276",
@@ -357,8 +357,8 @@
       "formal_name": "Nanyang Technological University",
       "imgext": "svg",
       "imgsource": "ICPC Global",
-      "verified": true,
-      "synced": false
+      "verified_at": "2026-11-26T00:00:00Z",
+      "synced": true
     },
     {
       "id": "1282",
@@ -367,8 +367,8 @@
       "formal_name": "National Cheng Kung University",
       "imgext": "svg",
       "imgsource": "ICPC Global",
-      "verified": true,
-      "synced": false
+      "verified_at": "2026-11-26T00:00:00Z",
+      "synced": true
     },
     {
       "id": "1302",
@@ -377,7 +377,7 @@
       "formal_name": "National Taiwan Ocean University",
       "imgext": "png",
       "imgsource": "ICPC Asia Jakarta 2026 Committee (resized)",
-      "verified": false,
+      "verified_at": null,
       "synced": false
     },
     {
@@ -387,8 +387,8 @@
       "formal_name": "National Taiwan University",
       "imgext": "svg",
       "imgsource": "ICPC Global",
-      "verified": false,
-      "synced": false
+      "verified_at": null,
+      "synced": true
     },
     {
       "id": "1308",
@@ -397,8 +397,8 @@
       "formal_name": "National Tsing Hua University",
       "imgext": "svg",
       "imgsource": "ICPC Global",
-      "verified": true,
-      "synced": false
+      "verified_at": "2026-11-26T00:00:00Z",
+      "synced": true
     },
     {
       "id": "1316",
@@ -407,8 +407,8 @@
       "formal_name": "National University of Singapore",
       "imgext": "svg",
       "imgsource": "ICPC Global",
-      "verified": true,
-      "synced": false
+      "verified_at": "2026-11-26T00:00:00Z",
+      "synced": true
     },
     {
       "id": "1465",
@@ -417,8 +417,8 @@
       "formal_name": "Pohang University of Science and Technology",
       "imgext": "svg",
       "imgsource": "ICPC Global",
-      "verified": true,
-      "synced": false
+      "verified_at": "2026-11-26T00:00:00Z",
+      "synced": true
     },
     {
       "id": "1636",
@@ -427,8 +427,8 @@
       "formal_name": "Seoul National University",
       "imgext": "svg",
       "imgsource": "ICPC Global",
-      "verified": false,
-      "synced": false
+      "verified_at": null,
+      "synced": true
     },
     {
       "id": "1730",
@@ -437,8 +437,8 @@
       "formal_name": "Sogang University",
       "imgext": "svg",
       "imgsource": "ICPC Global",
-      "verified": false,
-      "synced": false
+      "verified_at": null,
+      "synced": true
     },
     {
       "id": "3514",
@@ -447,8 +447,8 @@
       "formal_name": "Chulalongkorn University",
       "imgext": "svg",
       "imgsource": "ICPC Global",
-      "verified": false,
-      "synced": false
+      "verified_at": null,
+      "synced": true
     },
     {
       "id": "3638",
@@ -457,8 +457,8 @@
       "formal_name": "Ho Chi Minh City University of Technology",
       "imgext": "svg",
       "imgsource": "ICPC Global",
-      "verified": true,
-      "synced": false
+      "verified_at": "2026-11-26T00:00:00Z",
+      "synced": true
     },
     {
       "id": "3663",
@@ -467,8 +467,8 @@
       "formal_name": "University of Engineering and Technology - VNU",
       "imgext": "svg",
       "imgsource": "ICPC Global",
-      "verified": false,
-      "synced": false
+      "verified_at": null,
+      "synced": true
     },
     {
       "id": "3682",
@@ -476,8 +476,8 @@
       "name": "FPT Uni",
       "formal_name": "FPT University",
       "imgext": "jpg",
-      "imgsource": "ICPC Asia Jakarta 2026",
-      "verified": false,
+      "imgsource": "ICPC Asia Jakarta 2026 Submission",
+      "verified_at": "2026-11-26T00:00:00Z",
       "synced": false
     },
     {
@@ -487,8 +487,8 @@
       "formal_name": "University of Science and Technology - The University of Danang",
       "imgext": "svg",
       "imgsource": "ICPC Global",
-      "verified": true,
-      "synced": false
+      "verified_at": "2026-11-26T00:00:00Z",
+      "synced": true
     },
     {
       "id": "3705",
@@ -497,8 +497,8 @@
       "formal_name": "University of Science, VNU-HCM",
       "imgext": "svg",
       "imgsource": "ICPC Global",
-      "verified": true,
-      "synced": false
+      "verified_at": "2026-11-26T00:00:00Z",
+      "synced": true
     },
     {
       "id": "3728",
@@ -507,8 +507,8 @@
       "formal_name": "Posts and Telecommunications Institute of Technology, HN",
       "imgext": "svg",
       "imgsource": "ICPC Global",
-      "verified": true,
-      "synced": false
+      "verified_at": "2026-11-26T00:00:00Z",
+      "synced": true
     },
     {
       "id": "4242",
@@ -517,8 +517,8 @@
       "formal_name": "University of Information Technology - Vietnam National University HCM",
       "imgext": "png",
       "imgsource": "ICPC Global",
-      "verified": false,
-      "synced": false
+      "verified_at": null,
+      "synced": true
     },
     {
       "id": "5318",
@@ -527,8 +527,8 @@
       "formal_name": "National Economics University",
       "imgext": "svg",
       "imgsource": "ICPC Global",
-      "verified": true,
-      "synced": false
+      "verified_at": "2026-11-26T00:00:00Z",
+      "synced": true
     },
     {
       "id": "9176",
@@ -537,7 +537,7 @@
       "formal_name": "Singapore University of Technology and Design",
       "imgext": "png",
       "imgsource": "Previous ICPC Asia Jakarta",
-      "verified": false,
+      "verified_at": null,
       "synced": false
     },
     {
@@ -547,8 +547,8 @@
       "formal_name": "Xiamen University Malaysia",
       "imgext": "svg",
       "imgsource": "ICPC Global",
-      "verified": false,
-      "synced": false
+      "verified_at": null,
+      "synced": true
     },
     {
       "id": "10922",
@@ -557,7 +557,7 @@
       "formal_name": "VinUniversity",
       "imgext": "png",
       "imgsource": "ICPC Asia Jakarta 2026 Committee (resized)",
-      "verified": false,
+      "verified_at": null,
       "synced": false
     }
   ]
